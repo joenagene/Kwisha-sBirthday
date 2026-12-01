@@ -1,11 +1,19 @@
 const friendName = 'Lovey Kwisha';
-const yourName = 'Your friend';
+const yourName = 'Genee';
 
-const birthdayMessage = `Happy birthday to one of my favorite people!
+const birthdayMessage = `I'm really grateful to have you in my life. Thank you for being someone I can always share my random chikas with, from the most unserious things to the more serious ones. I genuinely enjoy our conversations, and I hope we get to share more stories, laughter, and memories together.
 
-I hope today reminds you how loved and appreciated you are. Thank you for all the laughter, memories, and little moments that make life brighter.
+You remind me of a sunflower because of the warmth and brightness you bring to the people around you. I hope that, just like a sunflower, you continue to bloom and find your sunshine even on the difficult days.
 
-Like a sunflower, may you always find your sunshine, even on the cloudy days. You deserve all the beautiful things life has to offer. Enjoy your special day!`;
+One of the things I admire about you is your willingness to explore and try new things. I hope you never lose that adventurous side of yours. Keep exploring, discovering new places, trying new experiences, and doing the things that make you happy. There's still so much beauty in the world waiting for you to discover.
+
+I wish you genuine happiness, peace of mind, and all the beautiful things you deserve. Sana matupad lahat ng dreams mo, even the ones you quietly keep to yourself. I hope this new chapter brings you more opportunities, meaningful experiences, and countless reasons to smile.
+
+I'll always be rooting for you and celebrating your little and big wins. And of course, I'm always here for your chikas, rants, and random life updates.
+
+Enjoy your special day, lovey! Keep blooming, keep exploring, and never stop being you.
+
+Love youuu! Happy birthday again! 💚`;
 
 const $ = id => document.getElementById(id);
 
